@@ -1,6 +1,8 @@
 
 
 # How to deploy
+* Requires AWS CLI to be installed https://aws.amazon.com/cli/
+* `pip install awscli`
 
 ## Front-end to S3
 From this project's root:
