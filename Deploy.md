@@ -2,7 +2,7 @@
 
 # How to deploy
 
-## Deploy freshly built front-end to S3
+## Front-end to S3
 From this project's root:
 * Checkout the branch you want to deploy
 * Run `grunt` to build the /dist
