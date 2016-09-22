@@ -3,6 +3,8 @@
 # How to deploy
 * Requires AWS CLI to be installed https://aws.amazon.com/cli/
 * `pip install awscli`
+* Then ask someone (Sheldon?) to set you up with the AWS IAM service, and get the AWS Access Key and AWS Secret Access Key, then run `aws configure` and enter those to finish AWS CLI setup
+http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration
 
 ## Front-end to S3
 From this project's root:
