@@ -1,0 +1,24 @@
+
+
+# How to deploy
+
+## Deploy freshly built front-end to S3
+From this project's root:
+* Checkout the branch you want to deploy
+* Run `grunt` to build the /dist
+* Run `./deploy.qa.sh` to deploy /dist to S3
+* In addition to `deploy.qa.sh`, there's `deploy.dev.sh` and `deploy.DEMO.sh` (use `./` at front of each command)
+
+Now the front end is on S3, but we're using CloudFront which caches everything. Eventually things expire but you can speed that up using invalidation.
+
+## Invalidate CloudFront Distribution
+Go to the CloudFront Distribution for the server, here's QA:
+* https://console.aws.amazon.com/cloudfront/home?region=us-west-2#distribution-settings:E1J1L7T3MUWTG4
+* click 'Invalidations'
+* click 'Create Invalidation'
+* enter:  `/*`
+* then click 'Invalidate' and wait for it to complete.
+
+When it's complete (about 10-15 minutes) the site will be up-to-date.
+
+You can also invalidate partial paths and it goes faster. We can invalidate 1000 paths a month for free ($0.005 per additional path), and wildcards count as 1 path -- `/*` is price efficient but not if you're in a hurry.
