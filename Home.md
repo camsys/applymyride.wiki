@@ -1,1 +1,1 @@
-Welcome to the applymyride wiki!
+* [Deploy Instructions](https://github.com/camsys/applymyride/wiki/Deploy)
