@@ -1,3 +1,5 @@
+# NOTE: NEED TO UPDATE FOR FMR
+
 # QA Release Process
 
 Code freeze is COB on the second Tuesday of each sprint. At this point develop is branched into an isolated release branch.  For example, if we are preparing to release version 2.0.2, create a release branch called 2.0.2.
