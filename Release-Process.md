@@ -29,14 +29,10 @@ All example below assume a release called 2.0.2 being pushed to a heroku server 
 1.  Push Changes to GitHub
   
      ```
-     git add index.html
+     git add app/index.html
      git commit -m "Updating version."
      git push origin 2.0.3
      ```
-
-1.  (Optional) Backup the database of the QA server.
-
-    ```heroku pg:backups capture -a oneclick-pa-qa```
 
 1.  Update QA Server
 
