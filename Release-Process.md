@@ -31,18 +31,13 @@ All example below assume a release called 2.0.2 being pushed to a heroku server 
      ```
      git add app/index.html
      git commit -m "Updating version."
-     git push origin 2.0.3
+     git push origin 2.0.2
      ```
 
-1.  Update QA Server
+1.  Build App and Push to AWS
 
-    ```git push oneclick-pa-qa 1.8.1:master```
-    
-    (note: sometimes you may need to add the ```--force``` flag)
-
-1.  Run Update Tasks
-
-    ```heroku run rake "update:v1.8.1[<param1,param2,...>]" -a oneclick-pa-qa```
+    ```grunt --force``` to build the app.
+    run the QA shell script: ```./deploy.qa.sh```
 
 1.  Mark tickets that are ready for QA as "Ready for QA".
 
@@ -50,4 +45,4 @@ All example below assume a release called 2.0.2 being pushed to a heroku server 
 
 ## Fixing Bugs on QA Release
 
-All bug fixes should be committed to the release branch (e.g. 1.8.1) and pushed to GitHub. Work with QA team to push these fixes back up to QA.
+All bug fixes should be committed to the release branch (e.g. 2.0.3) and pushed to GitHub. Work with QA team to push these fixes back up to QA.
