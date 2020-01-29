@@ -32,12 +32,21 @@ All example below assume a release called 2.0.0 being hosted on AWS.
      git push origin 2.0
      ```
 
-1.  Build App and Push to AWS
+1.  Build App
 
     ```grunt --force``` or ```grunt build``` to build the app.
+
+1.  Configure the AWS profile for QA. Create your own private access key on this account to use AWS CLI, if you don't have one already.
+
+    `aws configure`
+
+1.  Update QA Server
+
     run the QA shell script: ```./deploy.qa.sh```
 
-1.  Mark tickets that are ready for QA as "Ready for QA".
+1.  Mark JIRA tickets that are ready for QA as "Ready for QA".
+
+    Create a new version and set their Fix Version to it.
 
    Alert everyone on the team that the QA servers have been updated and the developers are responsible for moving their own tickets.
 
