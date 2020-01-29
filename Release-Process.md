@@ -44,6 +44,8 @@ All example below assume a release called 2.0.0 being hosted on AWS.
 
     run the QA shell script: ```./deploy.qa.sh```
 
+1.  Smoke Test QA site
+
 1.  Mark JIRA tickets that are ready for QA as "Ready for QA".
 
     Create a new version and set their Fix Version to it.
