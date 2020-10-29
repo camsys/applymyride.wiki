@@ -31,6 +31,9 @@ All example below assume a release called 2.0.0 being hosted on AWS.
      git commit -m "Updating version."
      git push origin 2.0
      ```
+1.  Confirm the new branch appears on GitHub.
+
+    [https://github.com/camsys/applymyride/branches](https://github.com/camsys/applymyride/branches)
 
 1.  Build App
 
