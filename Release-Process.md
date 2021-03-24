@@ -6,6 +6,8 @@ NOTE: You must be set up to deploy to AWS for this to work.
 
 All example below assume a release called 2.0.0 being hosted on AWS.
 
+We are using the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) to manage releases.
+
 1. Alert QA Team
 
     Ask the QA team politely if you may update the QA servers.
@@ -13,9 +15,9 @@ All example below assume a release called 2.0.0 being hosted on AWS.
 1. Create a release branch
 
      ```
-     git checkout master     # Make that you are on develop
-     git pull origin master  # Get the latest code from GitHub
-     git checkout -b 2.0   # Create a new branch based on develop
+     git checkout develop     # Make that you are on develop
+     git pull origin develop  # Get the latest code from GitHub
+     git checkout -b release/2.0   # Create a new branch based on develop
      ```
 
 1.  Edit index.html
@@ -29,7 +31,7 @@ All example below assume a release called 2.0.0 being hosted on AWS.
      ```
      git add app/index.html
      git commit -m "Updating version."
-     git push origin 2.0
+     git push origin release/2.0
      ```
 1.  Confirm the new branch appears on GitHub.
 
