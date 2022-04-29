@@ -6,8 +6,8 @@ The app doesn't use ruby directly, but the build process requires the haml rubyg
 You may need to install node.js first (e.g. `brew install node` on Mac, the latest version should run correctly now).
 
 + `sudo gem install haml -v '~> 4.0'` (haml 5 will not work)
-
-\* Ensure if you have multiple haml versions installed, that the package uses version 4. Other versions may need to be uninstalled to accommodate for this.
+    
+    Ensure if you have multiple haml versions installed, that the package uses version 4. Other versions may need to be uninstalled to accommodate for this.
 
 + `sudo gem install compass`
 
