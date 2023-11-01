@@ -11,9 +11,9 @@ From this project's root:
 * Checkout the branch you want to deploy
 * Run `grunt` to build the /dist
 * Run `./deploy.qa.sh` to deploy /dist to S3
-* In addition to `deploy.qa.sh`, there's `deploy.dev.sh` and `deploy.DEMO.sh` (use `./` at front of each command)
+* In addition to `deploy.qa.sh`, there's `deploy.dev.sh`, and `deploy.prod.sh` (use `./` at front of each command)
 
-Now the front end is on S3, but we're using CloudFront which caches everything. Eventually things expire but you can speed that up using invalidation.
+Now the front end is on S3, but we're using CloudFront which caches everything. Eventually things expire but you can speed that up using invalidation. The qa and dev scripts include creating invalidations. Prod should be invalidated manually as described below.
 
 ## Invalidate CloudFront Distribution
 Go to the CloudFront Distribution for the server, here's QA:
